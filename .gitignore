@@ -1,0 +1,40 @@
+# Virtual Environment
+venv/
+env/
+.venv/
+ENV/
+
+# Python compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Large dataset files (optional - if you don't want to upload them)
+*.csv
+
+# Large pickle files (too big for GitHub)
+similarity_genres.pkl
+movies.pkl
+
+# Environment variables (if you have any)
+.env
+
+# Python distribution / packaging
+*.egg-info/
+dist/
+build/
